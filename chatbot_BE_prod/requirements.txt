@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+markdown
+python-dotenv
+pydantic
+azure-identity
+azure-ai-projects
